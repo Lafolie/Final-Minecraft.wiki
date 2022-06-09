@@ -1,6 +1,6 @@
 Final Minecraft currently has the following features:
 
-* [Elemental Aspects](features/Elemental%20Aspects)
-* [Damage Numbers](features/Damage-Numbers)
-* [Crystals](features/Crystals)
+* [Elemental Aspects](Elemental%20Aspects)
+* [Damage Numbers](Damage-Numbers)
+* [Crystals](Crystals)
 * ~~Jobs~~

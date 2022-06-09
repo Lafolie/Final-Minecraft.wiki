@@ -1,7 +1,7 @@
 # [Final Minecraft](Home)
 
 # [Features](Features)
-* [Elemental Aspects](features/Elemental%20Aspects)
-* [Damage Numbers](features/Damage-Numbers)
-* [Crystals](features/Crystals)
+* [Elemental Aspects](Elemental%20Aspects)
+* [Damage Numbers](Damage-Numbers)
+* [Crystals](Crystals)
 * ~~Jobs~~
