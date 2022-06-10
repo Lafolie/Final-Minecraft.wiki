@@ -19,7 +19,7 @@ Do not attempt to extract any `.jar` files.
 
 # Custom Mod Loaders
 Final Minecraft is availble for download on CurseForge and GitHub.
-Ensure that you install all of the [Dependencies](#dependenciesdependencies).
+Ensure that you install all of the [Dependencies](#dependencies).
 
 # Dependencies
 Dependencies are other mods that are required by Final Minecraft to run. They do not add any content or features of their own.
