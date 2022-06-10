@@ -5,6 +5,15 @@ This mod is currently in alpha development and only adds [Elemental Aspects](Ele
 
 Many more features, and much more content is planned.
 
+# Update Policy
+* **Final Minecraft is Fabric mod. A Forge port will never be created.**
+* Final Minecraft development will always target the latest stable release of Minecraft. Whenever a new minor version is released (i.e. `1.18.x --> 1.19.0`) development will cease for the old version shortly after.
+* Old releases will remain avaiable for download, and will receive limited time support after being deprecated.
+* Final Minecraft will not be 'back-ported' to older versions.
+* If possible, development will target snapshots so that the mod may be immediately available on the release of new Minecraft versions.
+
+Players are free to download and compile the source themselves to play unstable development versions.
+
 # Project Aims
 The Final Minecraft project is designed and developed with these main concerns in mind (in no particular order):
 

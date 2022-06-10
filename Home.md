@@ -6,6 +6,8 @@
 # Latest Release
 As the mod is still in alpha, there is no release.
 
+For new players, see the [installtion instructions](Installation).
+
 **Version Info**
 * Release date: `00/00/2022`
 * Final Minecraft: `0.1.0 "Biggs"`
