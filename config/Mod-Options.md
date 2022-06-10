@@ -1,0 +1,5 @@
+- elements on/off
+- elements amt
+- elements mob default
+- dmg self/others/all/none
+- dmg server disable

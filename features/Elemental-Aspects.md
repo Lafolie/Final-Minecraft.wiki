@@ -57,7 +57,7 @@ Poison and Gravity are the Special Elements.
 They have no natural alignment, but are still natural Elements in their own right. The Special Elements are unique, rare, and used reservedly.
 
 # Of Players
-Cunning players can use Elemental Aspects to their advantage. By equipping armour imbued with Elemental Aspects (via Crystals), one can acquire Elemental Attributes and gain resistances (and weaknesses) for different Elements.
+Cunning players can use Elemental Aspects to their advantage. By equipping armour imbued with Elemental Aspects ([via Crystals](Crystals)), one can acquire Elemental Attributes and gain resistances (and weaknesses) for different Elements.
 
 ## Gaining Elements
 Players gain Elemental Attributes by equiping armour, ~~using items, casting magick, and using other abilities~~.
@@ -96,18 +96,18 @@ The rules for mobs are the same as players, except that mobs have **Innate Eleme
 Mobs such as Zombies that can use items will gain the effects of the items just as players can.
 
 ## Mob Variety
-The balance and spread of Elemental Attributes amongst the mobs in the base game is somewhat lacking since Minecraft was designed with this system in mind. This will be addressed in future versions of Final Minecraft, and for now by installing mods that add new mobs. [Final Minecraft's Elemental Aspects are fully compatible with all Fabrics mods](TODO:tag_link).
+The balance and spread of Elemental Attributes amongst the mobs in the base game is somewhat lacking since Minecraft was not designed with this system in mind. This will be addressed in future versions of Final Minecraft, and for now by installing mods that add new mobs. [Final Minecraft's Elemental Aspects are fully compatible with all Fabric mods](Datapacks).
 
 # Of Blocks
 Most blocks have Elemental Aspects. This means little for now, but will come into play when more content is added.
 
 ## About the Wind Element
-Final Minecraft treats many plants as trees as Wind Elemental. This decision was made as there are no real alternatives. Without this allocation, the Wind Element would be extremely rare and inaccessible to players, and as a Cardinal Element that should not be so.
+Final Minecraft treats many plants and trees as Wind Elemental. This decision was made as there are no real alternatives. Without this allocation, the Wind Element would be extremely rare and inaccessible to players, and as a Cardinal Element that should not be so.
 
 # Of Items
 Many items have Elemental Aspects. Attacking with an Elemental item (including stacks of blocks and items that aren't weapons or tools) deals physical Elemental damage.
 
 ## Crafted Equipment
-Crafted tools, weapons, and armour don't have Elemental Aspects. They are a blank slate, so that you may venture out to gather the means to imbue and customise them how you see fit.
+Crafted tools, weapons, and armour don't have Elemental Aspects. They are a blank slate, so that you may venture out to [gather the means](Crystals) to imbue and customise them how you see fit.
 
 As an exception to this rule, wooden tools are Wind Elemental, and stone tools are Earth Elemental.
