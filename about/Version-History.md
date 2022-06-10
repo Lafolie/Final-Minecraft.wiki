@@ -1,5 +1,5 @@
 # `Version 0.1.0 "Biggs"`
-**For Minecraft 1.18.2**
+**For Minecraft 1.19.0**
 ## New Features
 + Elemental Aspects system added
 + Damage number particles added
