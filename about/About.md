@@ -20,7 +20,7 @@ Overhauling vanilla content should be a last resort when all other balancing str
 Final Minecraft should be a high quality mod. Bugs, performance issues, and balancing should take priority over new content and features. Every release will undergo a polish pass once content has been frozen.
 
 ## Forever Free
-Free as in beer. Final Minecraft is, and always will be, [Free Open-Source Software](https://www.gnu.org/philosophy/free-sw.html) licensed with GNU GPLv3. This is a copyleft license, meaning that anyone is free to do as they wish with the source code. The GPLv3 also means that any derivates must bear the same license, and that the derivative source code must be made available for free.
+Free as in freedom. Final Minecraft is, and always will be, [Free Open-Source Software](https://www.gnu.org/philosophy/free-sw.html) licensed with GNU GPLv3. This is a copyleft license, meaning that any derivates must bear the same license, and that the derivative source code must be made available for free. The GPLv3 also means that anyone is free to do as they wish with the source code.
 
 ## Three Cs
 Final Minecraft shall emphasise:
