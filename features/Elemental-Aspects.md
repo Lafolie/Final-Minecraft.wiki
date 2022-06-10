@@ -36,7 +36,7 @@ Final Minecraft uses the *FFXI* system for determining effectiveness between Ele
 
 **Light is called Holy in Final Minecraft*
 
-[[elements.jpg|alt=Elemental alignment wheel.]]
+[[https://github.com/Lafolie/Final-Minecraft/wiki/img/elements.jpg|alt=Elemental alignment wheel.]]
 
 As detailed below, damage given and received can be modified depending on the Elemental Aspects of the combatants.
 
