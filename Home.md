@@ -1,5 +1,5 @@
 # Welcome to the Final Minecraft wiki!
-[Final Minecraft](https://github.com/Lafolie/FMC) is a [Fabric mod](https://fabricmc.net/) for [Minecraft Java Edition](https://minecraft.net) that adds [Final Fantasy](https://www.finalfantasy.com/) inspired content, developed by [Lafolie](https://github.com/Lafolie).
+[Final Minecraft](https://github.com/Lafolie/Final-Minecraft) is a [Fabric mod](https://fabricmc.net/) for [Minecraft Java Edition](https://minecraft.net) that adds [Final Fantasy](https://www.finalfantasy.com/) inspired content, developed by [Lafolie](https://github.com/Lafolie).
 
 [Read more about the Final Minecraft project.](About)
 

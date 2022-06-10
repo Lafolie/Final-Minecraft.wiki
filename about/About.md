@@ -1,5 +1,5 @@
 # Final Minecraft Project
-[Final Minecraft](https://github.com/Lafolie/FMC) is a [Fabric mod](https://fabricmc.net/) for [Minecraft Java Edition](https://minecraft.net) that adds [Final Fantasy](https://www.finalfantasy.com/) inspired content, developed by [Lafolie](https://github.com/Lafolie).
+[Final Minecraft](https://github.com/Lafolie/Final-Minecraft) is a [Fabric mod](https://fabricmc.net/) for [Minecraft Java Edition](https://minecraft.net) that adds [Final Fantasy](https://www.finalfantasy.com/) inspired content, developed by [Lafolie](https://github.com/Lafolie).
 
 This mod is currently in alpha development and only adds [Elemental Aspects](Elemental-Aspects), [Damage Numbers](Damage-Numbers), and [Crystals](Crystals).
 
