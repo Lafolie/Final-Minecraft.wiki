@@ -6,6 +6,8 @@ Many objects and creatures in your world have a natural Elemental imblance and e
 
 The Elemental Aspects feature enables players, blocks, and items to have Elemental Aspects that affect combat (and will perhaps affect more things in the future).
 
+The Elemental Aspects feature can be [configured in the mod options](Mod-Options).
+
 ## List of Elements
 There are currently 10 Elemental Aspects in the game:
 
@@ -34,7 +36,7 @@ Final Minecraft uses the *FFXI* system for determining effectiveness between Ele
 
 **Light is called Holy in Final Minecraft*
 
-![Elemental alignment wheel.](/img/elements.jpg)
+![Elemental alignment wheel.](elements.jpg)
 
 As detailed below, damage given and received can be modified depending on the Elemental Aspects of the combatants.
 
@@ -49,7 +51,7 @@ These can be considered as the 'basic' Elements, and their alignments form a whe
 ### Opposing Elements
 Dark and Holy are the Opposing Elements.
 
-Being opposites, they only resist themselves, and are only weak to the other.
+Being opposites, they only resist themselves, and are only weak to each other.
 
 ### Special Elements
 Poison and Gravity are the Special Elements.
@@ -60,7 +62,7 @@ They have no natural alignment, but are still natural Elements in their own righ
 Cunning players can use Elemental Aspects to their advantage. By equipping armour imbued with Elemental Aspects ([via Crystals](Crystals)), one can acquire Elemental Attributes and gain resistances (and weaknesses) for different Elements.
 
 ## Gaining Elements
-Players gain Elemental Attributes by equiping armour, ~~using items, casting magick, and using other abilities~~.
+Players gain **Elemental Attributes** by equiping armour, ~~using items, casting magick, and using other abilities~~.
 
 ## Attributes
 Final Minecraft uses 5 different Elemental Attributes that affect damage:
@@ -73,7 +75,7 @@ Final Minecraft uses 5 different Elemental Attributes that affect damage:
 6. Rejuvenation - *any damage fully heals*
 
 ### Multiple Attributes
-Attributes have a concept of priority. The priority is as listed above, with higher numbers having higher priority. For example, Magma Cubes have a resistance, immunity, and absorb Fire Elemental attacks. If hit with a Fire Elemental item (such as a Magma Block), the game will choose the Attribute with the highest priority - absorbtion. Thus, the Magma Cube will heal instead of taking damage.
+Attributes have a concept of priority. The priority is as listed above, with higher numbers having higher priority. For example, Magma Cubes have a resistance to, immunity to, and absorb Fire Elemental attacks. If hit with a Fire Elemental item (such as a Magma Block), the game will choose the Attribute with the highest priority - absorbtion. Thus, the Magma Cube will heal instead of taking damage.
 
 ### Multiple Elements
 Similarly, when an attack makes use of multiple Elements, the game will determine which Element is most effective. Using the Magma Cube example again, let us assume that we hit it with a special sword that is both Fire and Water Elemental (such a weapon would not normally exist). Since weakness has a lower priority than absorbtion, the Fire Element will be used, and the Magma Cube will be healed.
@@ -83,9 +85,21 @@ The weakness and resistance attributes are intertwined. There are various levels
 
 For example, equipping armour that is **Fire Elemental** will grant 2 points of **Fire Resistance**, 2 points of **Water Weakness**, and 1 point of **Ice Resistance**.
 
-By default, a single point equates to 10% of the total damage, and weak/resist effects can stack (which means they can also cancel each other out!).
+By default, a single point equates to 10% of the total damage, and weak/resist effects can stack (which means they can also cancel each other out!). Total Weak/Resist Affinity is very easy to caulculate:
+
+	affinity = resistance - weakness
 
 Think carefully about what Elemental items you equip.
+
+### Viewing your Affinity/Attributes
+
+To see your Elemental Affinities simply open the inventory screen and place the cursor over the 3D preview of your character. The tooltip will display the Attribute with the highest priority for each Element.
+
+[screenshot when this is implemented!]
+
+If you have a Weakness or Resistance Attribute, the game will display your total Affinity for that Element.
+
+This screen may be changed in later versions of Final Minecraft.
 
 ### Base Weakness/Resistance
 Certain special items might grant *"Base Elemental Aspects"*. These items grant points without applying additional effects. For example, a helmet that grants *Base Wind Elemental* will grant 2 points of Wind Resistance, leaving all other Attributes unaffected.
@@ -111,3 +125,6 @@ Many items have Elemental Aspects. Attacking with an Elemental item (including s
 Crafted tools, weapons, and armour don't have Elemental Aspects. They are a blank slate, so that you may venture out to [gather the means](Crystals) to imbue and customise them how you see fit.
 
 As an exception to this rule, wooden tools are Wind Elemental, and stone tools are Earth Elemental.
+
+## Affinity for Items
+Items typically have a single Elemental Aspect. This Aspect is represented internally by the Resistance Attribute. All the normal rules for Affinity apply: imbuing a Fire sword with Water will cancel out both elements, causing the sword to have no Elemental Aspect. Removing the Water Aspect (or reapplying Fire) will restore the Fire Aspect.

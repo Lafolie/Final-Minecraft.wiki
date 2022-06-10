@@ -1,2 +1,30 @@
 # Welcome to the Final Minecraft wiki!
-Final Minecraft is a Fabric mod for Minecraft that adds Final Fantasy inspired content.
+[Final Minecraft](https://github.com/Lafolie/FMC) is a [Fabric mod](https://fabricmc.net/) for [Minecraft Java Edition](https://minecraft.net) that adds [Final Fantasy](https://www.finalfantasy.com/) inspired content, developed by [Lafolie](https://github.com/Lafolie).
+
+[Read more about the Final Minecraft project.]()
+
+# Latest Release
+As the mod is still in alpha, there is no release.
+
+**Version Info**
+* Release date: `00/00/2022`
+* Final Minecraft: `0.1.0 "Biggs"`
+* For Minecraft Java: `1.18.2 "Caves & Cliffs Update Part 2`
+* [Changelist](Version-History#version-0.1.0-"biggs")
+
+# Development Version
+* Final Minecraft: `0.2.0 "Biggs"`
+* For Minecraft Java: `1.19.0 "The Wild Update"`
+* [Changelist](Version-History)
+
+See the [GitHub Project page](https://github.com/users/Lafolie/projects/3) for detailed development status.
+
+# Get Involved
+Do you have questions or suggestions? Did you find a bug or want to give feedback? Please [open an issue on GitHub](https://github.com/Lafolie/FMC/issues)! Lafolie uses the issues page to track progress and will respond.
+
+You can also join [the official Final Minecraft Discord](https://discord.gg/Kv6umW2vzy) where you can chat about the mod and find other players to play with.
+
+# Useful Links
+* [Features](Features)
+* [Installation](Installation)
+* [Mod Options](Mod-Optons)
