@@ -5,3 +5,7 @@
 * [Damage Numbers](Damage-Numbers)
 * [Crystals](Crystals)
 * ~~Jobs~~
+
+# [Configuration](Configuration)
+* [Mod Options](Mod-Options)
+* [Datapacks](Datapacks)
