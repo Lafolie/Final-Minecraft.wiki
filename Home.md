@@ -1,1 +1,2 @@
-Welcome to the FMC wiki!
+# Welcome to the Final Minecraft wiki!
+Final Minecraft is a Fabric mod for Minecraft that adds Final Fantasy inspired content.
