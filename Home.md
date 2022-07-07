@@ -3,6 +3,8 @@
 
 The mod needs to be installed on both the server and the client.
 
+Head on over to the [features page](Features) for an overview of the contents of the mod.
+
 [Read more about the Final Minecraft project.](About)
 
 # Latest Release

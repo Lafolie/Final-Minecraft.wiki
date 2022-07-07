@@ -1,8 +1,16 @@
 # `Version 0.1.0 "Biggs"`
-**For Minecraft 1.19.0**
+**For Minecraft 1.18.2**
+
+*Alpha version*
+
 ## New Features
 + Elemental Aspects system added
 + Damage number particles added
++ Caldendar system added
++ Zodiac signs added
++ Crystal items & blocks added
++ Custom DateTime API 
++ Custom advanced particle systems API
 + Config files available
 ## Community
 + Wiki created
