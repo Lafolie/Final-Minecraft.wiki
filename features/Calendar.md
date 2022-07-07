@@ -4,7 +4,7 @@ The initial date of a brand new world is:
 
 	Firesday, 1st of Bismarck, Year 1000
 
-> It is important to never used the `/time set` command! Doing so will reset the caldendar back to the initial date. This is default Msinecraft behaviour, but may be patched out in a future Final Minecraft update.
+> It is important to never used the `/time set` command! Doing so will reset the caldendar back to the initial date. This is default Minecraft behaviour, but may be patched out in a future Final Minecraft update.
 
 # Summary
 
@@ -12,8 +12,7 @@ The Final Minecraft calendar is a little different from real-time:
 
 * There are 24 hours in a day
 * There are 8 days in a week
-* There are 3 weeks (32 days) in a month
-* There are 4 weeks in a month
+* There are 4 weeks (32 days) in a month
 * There are 12 months in a year
 * There are 384 days in a year
 
@@ -21,13 +20,13 @@ Mathematically, it is much simpler than real-time; there are no leap seconds/day
 
 # Weekdays
 
-The 8 days of the week represent the 6 [Cardinal Elements](Elemental-Aspects#Cardinal-Elements) plus the two [Opposing Elements](Elemental-Aspects#Opposing-Elements). They are, in order:
+The 8 days of the week represent the 6 [Cardinal Elements](Elemental-Aspects#cardinal-elements) plus the two [Opposing Elements](Elemental-Aspects#opposing-elements). They are, in order:
 * Firesday
 * Iceday
 * Thundersday
 * Windsday
 * Watersday
-* Earthday
+* Earthsday
 * Holyday
 * Darksday
 

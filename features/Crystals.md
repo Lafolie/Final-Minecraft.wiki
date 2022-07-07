@@ -33,9 +33,9 @@ The Crystal Pedestal block is mostly a decorative block, but it is necessary for
 
 # Home Crystals
 
-The Home Crystal is a special struture that is built by players, simialr to a Nether Portal or Beacon. The block itself is unobtainable. They emit light at the maximum level, and hover above their pedestal.
+The Home Crystal is a special structure that is built by players, similar to a Nether Portal or Beacon. The block itself is unobtainable. They emit light at the maximum level, and hover above their pedestal.
 
-Home Crystals are very expsenvie to create, and are designed to prevent abuse of their bonuses. They also require upkeep.
+Home Crystals are very expsenive to create, and are designed to prevent abuse of their bonuses. They also require upkeep.
 
 ## Building a Home Crystal
 
@@ -63,7 +63,7 @@ A Home Crystal with more than 50% charge will allow nearby players to change Job
 
 ## Stabilisation
 
-As powerful objects, Home Crystals must be stablised by a pedestal block. If the pedestal is removed it, it should be replaced as soon as possible.
+As powerful objects, Home Crystals must be stablised by a pedestal block. If the pedestal is removed the crystal becomes destabilised, so it should be replaced as soon as possible.
 
 ## Charge
 
